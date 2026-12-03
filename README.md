@@ -19,7 +19,7 @@ I build intelligent applications and reliable software systems, with an emphasis
 | [ModelOps Sentinel](https://github.com/Vriddhi05/ModelOps-Sentinel-) | Versioned scikit-learn inference, transactional prediction audit, and reference-profile drift checks. |
 | [Agentic Literature Analysis](https://github.com/Vriddhi05/agentic-literature-analysis) | Semantic search, cited extractive synthesis, clustering, and research-report export. |
 
-More repositories and case studies: **[engineering portfolio](https://vriddhi05.github.io/)** · [public project archive](https://vriddhi05.github.io/#archive).
+More repositories and case studies: **[engineering portfolio](https://vriddhi05.github.io/)** · [public project archive](https://vriddhi05.github.io/#work).
 
 ## Technical capabilities
 
